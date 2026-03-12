@@ -1,0 +1,21 @@
+{
+  "name": "activity-ranking-qa",
+  "version": "1.0.0",
+  "description": "QA Test Suite for Activity Ranking API – City-Based Weather Forecast Mobile App",
+  "scripts": {
+    "test:android": "PLATFORM=android mocha tests/appium/**/*.test.js --timeout 120000",
+    "test:ios": "PLATFORM=ios mocha tests/appium/**/*.test.js --timeout 120000",
+    "test:all": "npm run test:android && npm run test:ios"
+  },
+  "dependencies": {
+    "webdriverio": "^8.29.0",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Shubham Singh",
+  "license": "MIT"
+}
